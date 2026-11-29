@@ -99,7 +99,7 @@
     - Algebraic Geometry
     - Spectral Theory
   highlight: true
-  type: Journal
+  type: Preprint
 
 - id: ParametricGradients
   title: 'Elimination Without Eliminating: Computing Complements of Real Hypersurfaces Using Pseudo-Witness Sets'
