@@ -40,7 +40,11 @@ The following is tentative:
 | 1:00 - 1:30 | *Coffee Break* | *Coffee Break* | *Coffee Break* |  |
 | 1:30 - 5:00 | Group Projects | Group Projects | Group Projects |  |
 | 5:00 - 5:30 |  | Lightning Talks |  |  |
-| Evening |  | Group Outing |  |  |
+| Evening |  | [Group Outing](#group-outing) |  |  |
+
+### Group Outing
+
+We will walk over together to [The Plains Taproom](https://theplainstaproom.com/) after the lightning talks on Tuesday. Located at [200 W Glenn Avenue, Suite 200, Auburn, AL 36830](https://www.google.com/maps/place/?cid=6977436812143104969), the taproom offers self-pour craft beer, wine, cider, and seltzer, along with burgers, sandwiches, and shareable dishes.
 
 ## Projects
 We will form groups to work on various Macaulay2 projects throughout the week. Here are their descriptions:
