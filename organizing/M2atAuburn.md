@@ -11,6 +11,8 @@ sections: Overview, Talks, Schedule, Participant Information, Funding
 #### February 22-25th, 2027
 Organizers: [John Cobb](https://johndcobb.github.io), [Sean Grate](https://seangrate.com), [Michael Brown](https://webhome.auburn.edu/~mkb0096/)
 
+**Announcement:** There is a short weekend Macaulay2 workshop (topic TBA) to be held at Georgia Tech immediately after this one, organized by Douglas Torrance. More details [here](https://d-torrance.github.io/m2-micro-workshops-26-27/workshops/03-georgia-tech/).
+
 ## Overview
 [Macaulay2 workshops](https://macaulay2.com/Events/) have historically served as the primary onboarding for Macaulay2 and consists of tutorials, presentations, and working on group projects. Persons of all levels of Macaulay2 experience and knowledge are encouraged to apply. This workshop will aim to serve several purposes:
 - To expand the capabilities and functionality of Macaulay2 and its accompanying packages.
