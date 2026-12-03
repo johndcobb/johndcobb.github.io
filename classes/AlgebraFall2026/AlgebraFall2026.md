@@ -146,5 +146,5 @@ A few good additions, assuming this is abstract/graduate algebra:
 - [Keith Conrad’s expository papers](https://kconrad.math.uconn.edu/blurbs/) - excellent short notes on specific topics: quotient groups, Sylow theorems, irreducibility tests, finite fields, Galois theory, etc.
 - [J.S. Milne’s course notes](https://www.jmilne.org/math/CourseNotes/) - concise graduate-level notes, especially useful for Group Theory and Fields and Galois Theory.
 - [MIT OCW 18.703 Modern Algebra](https://ocw.mit.edu/courses/18-703-modern-algebra-spring-2013/) - has lecture notes, problem sets, and exams; good for extra practice.
-- [Aluffi, Algebra: Chapter 0](https://bookstore.ams.org/gsm-104) - a more modern/category-flavored graduate text; good for students who want a different viewpoint from Dummit and Foote.
+- [Aluffi, Algebra: Chapter 0](https://www.math.fsu.edu/~aluffi/mainhtmls/pubs.html#Chapter0) - a more modern/category-flavored graduate text; good for students who want a different viewpoint from Dummit and Foote.
 - [SageMath](https://www.sagemath.org/) and [GAP](https://www.gap-system.org/) - useful for experimenting with groups, permutations, finite fields, and examples.

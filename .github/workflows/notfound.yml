@@ -29,6 +29,7 @@ jobs:
       - name: Build Jekyll
         run: bundle exec jekyll build
       - name: Check links in the built website
+        id: links
         uses: lycheeverse/lychee-action@v2
         with:
           lycheeVersion: v0.24.2
@@ -37,8 +38,19 @@ jobs:
             --root-dir '${{ github.workspace }}/_site'
             --no-progress
             './_site/**/*.html'
-          output: /tmp/link-check-report.md
-          fail: true
+          format: json
+          output: /tmp/link-check.json
+          fail: false
+      - name: Report broken and unverified links
+        shell: bash
+        env:
+          LYCHEE_EXIT_CODE: ${{ steps.links.outputs.exit_code }}
+        run: |
+          case "$LYCHEE_EXIT_CODE" in
+            0|2) ;;
+            *) echo "::error::Lychee could not complete (exit $LYCHEE_EXIT_CODE)."; exit 1 ;;
+          esac
+          python3 .github/scripts/link_report.py /tmp/link-check.json | tee /tmp/link-check-report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Save link report
         if: always()
         uses: actions/upload-artifact@v4

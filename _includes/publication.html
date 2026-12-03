@@ -74,6 +74,8 @@
       <a href="http://doi.org/{{ pub.short_doi }}">
         <i class="fas fa-anchor" aria-hidden="true"></i> DOI: {{ pub.short_doi }}
       </a>
+    {% elsif pub.doi %}
+      <span>DOI: {{ pub.doi }}</span>
     {% endif %}
     {% if pub.arxiv %}
       <a href="https://arxiv.org/abs/{{ pub.arxiv }}">

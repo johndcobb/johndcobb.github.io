@@ -11,7 +11,7 @@ bundle exec jekyll serve --livereload
 
 ## Broken-link checks
 
-The **Not Found Bot** workflow builds the website and checks links in the generated HTML on pushes and pull requests to `master`, on the first of each month, and through **Actions → Not Found Bot → Run workflow**. It checks internal pages and files as well as external websites, including links generated from YAML data and templates. Broken links fail the check and appear in the Actions job summary and the downloadable `link-check-report` artifact. Request failures such as timeouts or access restrictions are reported too; review them before changing a link.
+The **Not Found Bot** workflow builds the website and checks links in the generated HTML on pushes and pull requests to `master`, on the first of each month, and through **Actions → Not Found Bot → Run workflow**. It checks internal pages and files as well as external websites, including links generated from YAML data and templates. Missing local files and external pages that return HTTP 404 or 410 fail the check. Other external failures, including access restrictions and connection errors, appear under **External links needing review** in the Actions job summary and downloadable `link-check-report` artifact.
 
 On monthly and manual runs, a separate job uses notfoundbot to suggest HTTPS upgrades and Internet Archive replacements for Markdown links. An existing pull request labeled `notfoundbot` pauses new suggestions, with a review link in the job summary, but never prevents the website check from running. Merge or close that pull request to resume automatic suggestions.
 

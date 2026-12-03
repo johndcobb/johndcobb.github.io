@@ -82,7 +82,7 @@
   location: Madison, WI
   dates: Spring 2023
   url: "/organizing/3264"
-  book: "https://doi.org/10.1017/CBO9781139062046"
+  book: "https://github.com/eisenbud/IntersectionTheory"
   image: 3264.jpg
   description: "3264 and all that is a textbook by David Eisenbud and Joe Harris. This page organizes the Spring 2023 reading schedule."
 - title: UW Madison Math Meet
@@ -114,7 +114,7 @@
   role: Organizer
   dates: Fall 2019-Fall 2023
   location: Madison, WI
-  url: "https://wiki.math.wisc.edu/index.php/Directed_Reading_Program"
+  url: "https://web.archive.org/web/20240604202615/https://wiki.math.wisc.edu/index.php/Directed_Reading_Program"
   image: drp.jpg
   description: "The DRP is a math mentoring program that pairs undergraduate students with graduate student mentors, for a semester-long independent study project."
   highlight: 3
@@ -123,7 +123,7 @@
   location: Madison, WI
   dates: Fall 2021 - Spring 2024
   type: Seminar
-  url: "https://hilbert.math.wisc.edu/wiki/index.php/Graduate_Algebraic_Geometry_Seminar"
+  url: "https://web.archive.org/web/20240518172553/https://wiki.math.wisc.edu/index.php/Graduate_Algebraic_Geometry_Seminar"
   image: grothendieck_devil.jpg
   description: "The purpose of this seminar is to learn algebraic geometry and commutative algebra by giving and listening to talks in a informal setting."
   highlight: 4

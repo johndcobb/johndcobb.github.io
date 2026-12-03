@@ -34,7 +34,7 @@ There are thirteen 25-minute talks by:
     Abstract: Fix a polynomial $P$.  How complicated is the set of all polynomials obtained from $P$ by changes of coordinates?  This question, and many others, generalise as follows: given a representation an algebraic group, how complicated is the orbit of a given element?  I will describe some answers, featuring toric varieties, Newton polyhedra, and stacks.
   </details>
 
-- [Jörg Frauendiener](https://www.otago.ac.nz/maths-and-stats/people/professor-jorg-frauendiener) (University of Otago)
+- [Jörg Frauendiener](https://gravity.otago.ac.nz/faculty/people/jorg-frauendiener/) (University of Otago)
   <details>
     <summary>A computational approach to Riemann surfaces with applications in Physics</summary>
     Abstract: Integrable systems have a wide range of applications in fluid mechanics, general relativity and other areas of science. Many such systems have solutions which can be described in terms of Theta functions defined on Riemann surfaces. In this talk, we discuss our computational approach to evaluate these functions given data to define a Riemann surface. We show how to obtain a homology basis, the independent holomorphic differentials and from those the corresponding Riemann matrix. We demonstrate some applications, such as solutions to some integrable equations, the visualisation of stationary, axisymmetric relativistic systems. Finally, we discuss an application to the Schottky problem.

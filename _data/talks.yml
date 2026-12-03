@@ -39,7 +39,7 @@
   city: Boston, MA
   type: Conference
   date: 2026-03-28
-  url: https://www.ams.org/meetings/sectional/2331_program.html
+  url: https://meetings.ams.org/math/spring2026e/meetingapp.cgi
 - title: "Solid State Physics and AG"
   location: Chiang Mai University Colloquium
   city: Chiang Mai, Thailand
@@ -99,7 +99,7 @@
   city: Savannah, GA 
   type: Conference
   date: 2024-10-05
-  url: "https://www.ams.org/meetings/sectional/2315_program.html"
+  url: "https://meetings.ams.org/math/fall2024se/meetingapp.cgi"
 - title: "Multigraded Stillman Conjecture"
   location: URiCA (Upcoming researchers in CA) 2024
   city: Lincoln, NE
@@ -111,13 +111,13 @@
   city: San Francisco, CA
   type: Conference
   date: 2024-05-04
-  url: https://www.ams.org/meetings/sectional/2299_program.html
+  url: https://meetings.ams.org/math/spring2024w/meetingapp.cgi
 - title: "Multigraded Stillman Conjecture"
   location: UW Madison Algebra and AG Seminar
   city: Madison, WI
   type: Seminar
   date: 2024-05-02
-  url: "https://wiki.math.wisc.edu/index.php/Algebra_and_Algebraic_Geometry_Seminar_Spring_2024"
+  url: "https://web.archive.org/web/20240710174420/https://wiki.math.wisc.edu/index.php/Algebra_and_Algebraic_Geometry_Seminar_Spring_2024#John_Cobb"
 - title: "Multigraded Stillman Conjecture"
   location: Iowa State University Algebra and Geometry Seminar
   city: Ames, IA
@@ -191,7 +191,7 @@
   city: Eindhoven, The Netherlands
   type: Conference
   date: 2023-07-11
-  url: https://www.siam.org/conferences-events/past-event-archive/ag23/
+  url: https://ag.siag.siam.org/archive/wiki-html/SIAM_Conference_on_Applied_Algebraic_Geometry_2023.html
   abstract: "The syzygies of projective curves are fairly well understood — for instance, an influential theorem of Gruson, Lazarsfeld, and Peskine gives optimal bounds on their regularity. There has been a flurry of activity in the past two decades centered around generalizing work on syzygies to the toric setting. I will discuss work that lifts machinery for understanding syzygies of projective curves to obtain a bound on the multigraded regularity of a curve in a product of projective spaces."
   highlight: true
 - title: "Virtual Resolutions and Syzygies"
@@ -205,7 +205,7 @@
   type: Seminar
   city: Madison, WI
   date: 2022-02-01
-  url: https://wiki.math.wisc.edu/index.php/Graduate_Algebraic_Geometry_Seminar_Spring_2023
+  url: https://web.archive.org/web/20230921182651/https://wiki.math.wisc.edu/index.php/Graduate_Algebraic_Geometry_Seminar_Spring_2023#February_1
   abstract: "In this talk, I'd like to talk about some methods used in enumerative geometry. I'll define what a Chow ring is, count some things with it, and tell you why you should read '3264 and all that' this semester with me."
 - title: "Multigraded regularity of curves"
   type: Poster
@@ -217,7 +217,7 @@
   type: Conference
   city: Salt Lake City, UT
   date: 2022-10-22
-  url: https://www.ams.org/meetings/sectional/2295_other.html
+  url: https://meetings.ams.org/math/fall2022w/meetingapp.cgi
   abstract: "Understanding the syzygies among the equations defining a projective variety continues to be instrumental in understanding their properties. Starting from polynomials and proceeding with specific examples, the first part of the talk will motivate the existence of virtual syzygies which work for the larger class of toric varieties. We will then focus on recent work addressing a few questions about these analogues, such as: How can we construct (families of) examples? How complicated do they get (at least in the case of curves)?"
   slides: /talks/Virtual_Resolutions_and_Syzygies_Utah.pdf
   highlight: true
@@ -243,7 +243,7 @@
   city: Madison, WI
   date: 2022-04-18
   type: Outreach
-  url: https://hilbert.math.wisc.edu/wiki/index.php/Madison_Math_Circle
+  url: https://mathcircles.org/circles/madison-math-circle/
   highlight: true
 - title: "Syzygies and Koszul Cohomology"
   location: UW Madison Graduate AG Seminar
@@ -251,12 +251,12 @@
   city: Madison, WI
   abstract: Early on in the history of algebraic geometry it was recognized that many properties/invariants of projective varieties could be deduced by looking at their hyperplane sections. Starting in the 1950s, this classical picture was gradually refined into general theory by people like Serre and Kodaira — many hard-earned numbers could now be obtained by more brainless methods. I hope to motivate a few ideas in the 1980’s as a continuation of this story beginning from Serre’s vanishing theorem.
   date: 2021-10-04
-  url: https://www.math.wisc.edu/wiki/index.php/Graduate_Algebraic_Geometry_Seminar
+  url: https://web.archive.org/web/20221006065944/https://wiki.math.wisc.edu/index.php/Graduate_Algebraic_Geometry_Seminar_Fall_2021#November_4
 - title: "Rooms on a Sphere"
   location: UW Madison AMS Student Chapter Seminar
   city: Madison, WI
   type: Seminar
-  url: https://hilbert.math.wisc.edu/wiki/index.php/AMS_Student_Chapter_Seminar
+  url: https://web.archive.org/web/20220331124703/https://hilbert.math.wisc.edu/wiki/index.php/AMS_Student_Chapter_Seminar#September_29.2C_John_Cobb
   abstract: A classic combinatorial lemma becomes very simple to state and prove when on the surface of a sphere, leading to easy constructive proofs of some other well known theorems.
   date: 2021-09-29
 - title: "AG Beer Label"
@@ -272,7 +272,7 @@
   location: UW Madison Graduate AG Seminar
   type: Seminar
   city: Madison, WI
-  url: https://www.math.wisc.edu/wiki/index.php/Graduate_Algebraic_Geometry_Seminar
+  url: https://web.archive.org/web/20220626162829/https://wiki.math.wisc.edu/index.php/Graduate_Algebraic_Geometry_Seminar_Fall_2020#Fall_2020
   notes: /talks/Boij-Söderberg.pdf
   abstract: The main complication to understanding the structure of a module M comes from the lack of a basis. Instead, we have a system of generators with some relations between them, and then relations between those relations, and so on. Hilbert’s insight in 1890 was that by associating free resolutions to M, we can keep track of this data and get a handle on its structure. In 2006, Mats Boij and Jonas Söderberg put out a few striking conjectures (now theorems due to Eisenbud and Schreyer in 2007) that greatly improved our understanding of free resolutions of modules over polynomial rings k[x_1,…,x_n] where k is a field, yielding near immediate proofs to a number of other conjectures. Starting from the definition of a free resolution and proceeding by examples, I will introduce Betti tables and a convex cone they span, the Boij-Söderberg conjectures that completely characterize this cone, and then sketch a surprising duality with the cohomology tables of vector bundles on projective spaces that powers the proof.
   date: 2020-11-11
@@ -280,7 +280,7 @@
   location: AMS Contributed Paper Session on Partial Differential Equations
   type: Conference
   city: Baltimore, MD
-  url: https://jointmathematicsmeetings.org/amsmtgs/2217_abstracts/1145-35-453.pdf
+  url: https://web.archive.org/web/20221101223809/https://www.jointmathematicsmeetings.org/amsmtgs/2217_abstracts/1145-35-453.pdf
   date: 2019-01-16
 - title: "Quaternion-Valued Solutions to the KdV"
   location: JMM Undergraduate Poster Session
